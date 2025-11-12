@@ -1,0 +1,8 @@
+SpeechRecognition 
+pyaudio
+playsound
+gtts
+streamlit
+flet
+customtkinter
+googletrans==4.0.0-rc1 
